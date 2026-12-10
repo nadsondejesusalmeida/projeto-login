@@ -33,8 +33,16 @@
 	<title>Projeto Login</title>
 	
 	<link rel="canonical" href="https://nadsondejesusalmeida.github.io/projeto-login/" />
+
+	<!-- Estilos -->
+	<link rel="stylesheet" href="/assets/styles/root.css" type="text/css" media="all" />
+	<link rel="stylesheet" href="/style.css" type="text/css" media="all" />
+	<link rel="stylesheet" href="/assets/styles/components/global-sidebar.css" type="text/css" media="all" />
+	<link rel="stylesheet" href="/assets/styles/components/global-footer.css" type="text/css" media="all" />
 	<link rel="stylesheet" href="style.css" type="text/css" media="all" />
 	<link rel="stylesheet" href="styles/media-query.css" type="text/css" media="all" />
+
+	<!-- Scripts -->
 	<script type="application/ld+json">
 		{
 			"@context": "https://schema.org",
@@ -46,8 +54,15 @@
 			"image": "https://nadsondejesusalmeida.github.io/assets/images/jpg/projeto-login.jpg"
 		}
 	</script>
+	<script src="/assets/scripts/theme.js" defer></script>
+	<script src="/assets/scripts/ui/global-sidebar.js" defer></script>
+	<script src="/assets/scripts/ui/global-footer.js" defer></script>
 </head>
 <body>
+	<header>
+		<button type="button" id="global-sidebar-open-button" class="default"></button>
+	</header>
+	
 	<main>
 		<section id="login">
 			<div id="image"></div>
@@ -56,20 +71,26 @@
 				<p>Seja bem-vindo(a) novamente. Faça login para acessar a sua conta e configurar o seu ambiente.</p>
 				<form action="login.php" method="POST">
 					<div class="fields">
-						<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" height="1.5em" width="1.5em"><path fill="currentColor" d="M24 23.95q-3.3 0-5.4-2.1-2.1-2.1-2.1-5.4 0-3.3 2.1-5.4 2.1-2.1 5.4-2.1 3.3 0 5.4 2.1 2.1 2.1 2.1 5.4 0 3.3-2.1 5.4-2.1 2.1-5.4 2.1ZM11 40q-1.25 0-2.125-.875T8 37v-1.7q0-1.9.95-3.25T11.4 30q3.35-1.5 6.425-2.25Q20.9 27 24 27q3.1 0 6.15.775 3.05.775 6.4 2.225 1.55.7 2.5 2.05.95 1.35.95 3.25V37q0 1.25-.875 2.125T37 40Z"/></svg>
+						<div class="icon-container">
+							<svg class="icon" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" height="1.5em" width="1.5em"><path fill="currentColor" d="M24 23.95q-3.3 0-5.4-2.1-2.1-2.1-2.1-5.4 0-3.3 2.1-5.4 2.1-2.1 5.4-2.1 3.3 0 5.4 2.1 2.1 2.1 2.1 5.4 0 3.3-2.1 5.4-2.1 2.1-5.4 2.1ZM11 40q-1.25 0-2.125-.875T8 37v-1.7q0-1.9.95-3.25T11.4 30q3.35-1.5 6.425-2.25Q20.9 27 24 27q3.1 0 6.15.775 3.05.775 6.4 2.225 1.55.7 2.5 2.05.95 1.35.95 3.25V37q0 1.25-.875 2.125T37 40Z"/></svg>
+						</div>
 						<input type="email" name="email" id="email" maxlength="30" autocomplete="email" placeholder="Seu e-mail" required />
 						<label for="email">Email</label>
 					</div>
 					<div class="fields">
-						<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" height="1.5em" width="1.5em"><path fill="currentColor" d="M14 30.45q2.7 0 4.575-1.875T20.45 24q0-2.7-1.875-4.575T14 17.55q-2.7 0-4.575 1.875T7.55 24q0 2.7 1.875 4.575T14 30.45ZM14 36q-5 0-8.5-3.5T2 24q0-5 3.5-8.5T14 12q4.25 0 7.125 2.325t4.025 5.925h16.6q.3 0 .55.1.25.1.5.35l2.15 2.15q.25.25.35.5.1.25.1.55 0 .3-.1.55-.1.25-.35.5l-5.2 5.2q-.25.25-.5.35-.25.1-.55.1-.3 0-.55-.1-.25-.1-.5-.35L34.5 27l-3.15 3.15q-.25.25-.5.35-.25.1-.55.1-.3 0-.55-.1-.25-.1-.5-.35l-2.5-2.5h-1.6q-.95 3.75-4.025 6.05T14 36Z"/></svg>
+						<div class="icon-container">
+							<svg class="icon" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" height="1.5em" width="1.5em"><path fill="currentColor" d="M14 30.45q2.7 0 4.575-1.875T20.45 24q0-2.7-1.875-4.575T14 17.55q-2.7 0-4.575 1.875T7.55 24q0 2.7 1.875 4.575T14 30.45ZM14 36q-5 0-8.5-3.5T2 24q0-5 3.5-8.5T14 12q4.25 0 7.125 2.325t4.025 5.925h16.6q.3 0 .55.1.25.1.5.35l2.15 2.15q.25.25.35.5.1.25.1.55 0 .3-.1.55-.1.25-.35.5l-5.2 5.2q-.25.25-.5.35-.25.1-.55.1-.3 0-.55-.1-.25-.1-.5-.35L34.5 27l-3.15 3.15q-.25.25-.5.35-.25.1-.55.1-.3 0-.55-.1-.25-.1-.5-.35l-2.5-2.5h-1.6q-.95 3.75-4.025 6.05T14 36Z"/></svg>
+						</div>
 						<input type="password" name="senha" id="password" minlength="8" maxlength="30" autocomplete="current-password" placeholder="Sua senha" required />
 						<label for="password">Senha</label>
 					</div>
 					<input type="submit" value="Entrar" />
-					<a href="esqueci.html" class="buttons">Esqueci a senha <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" height="1.5em" width="1.5em"><path fill="currentColor" d="M7 40q-1.2 0-2.1-.9Q4 38.2 4 37V11q0-1.2.9-2.1Q5.8 8 7 8h34q1.2 0 2.1.9.9.9.9 2.1v26q0 1.2-.9 2.1-.9.9-2.1.9Zm17-15.4q.25 0 .425-.075t.375-.175L40.5 14.1q.25-.15.375-.4t.125-.55q0-.65-.575-1.025-.575-.375-1.175.025L24 21.9 8.8 12.15q-.6-.4-1.2-.05-.6.35-.6 1 0 .3.15.575.15.275.35.425l15.7 10.25q.2.1.375.175.175.075.425.075Z"/></svg></a>
+					<a href="esqueci.html" class="buttons">Esqueci a senha <svg class="icon" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" height="1.5em" width="1.5em"><path fill="currentColor" d="M7 40q-1.2 0-2.1-.9Q4 38.2 4 37V11q0-1.2.9-2.1Q5.8 8 7 8h34q1.2 0 2.1.9.9.9.9 2.1v26q0 1.2-.9 2.1-.9.9-2.1.9Zm17-15.4q.25 0 .425-.075t.375-.175L40.5 14.1q.25-.15.375-.4t.125-.55q0-.65-.575-1.025-.575-.375-1.175.025L24 21.9 8.8 12.15q-.6-.4-1.2-.05-.6.35-.6 1 0 .3.15.575.15.275.35.425l15.7 10.25q.2.1.375.175.175.075.425.075Z"/></svg></a>
 				</form>
 			</div>
 		</section>
 	</main>
+
+	<button type="button" id="theme-color-button" class="default"></button>
 </body>
 </html>

@@ -1,41 +1,37 @@
-@charset 'UTF-8';
-
-/*
-	Verde: 49A09D
-	Lilás: 5F2C82
-*/
-
 :root {
 	--primary-color: #49A09D;
 	--secondary-color: #5F2C82;
 }
 
-* {
-	margin: 0;
-	padding: 0;
-	font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-	box-sizing: border-box;
+body {
+	display: flex;
+	flex-direction: column;
+	background-color: var(--secondary-color);
 }
 
-html, body {
-	width: 100vw;
-	height: 100dvh;
-	background-color: var(--secondary-color);
+header {
+	padding: 0 5px;
+	width: 100%;
+	height: 40px;
+	display: flex;
+	justify-content: flex-start;
+	align-items: center;
+	background-color: var(--primary-color);
 }
 
 main {
 	width: 100vw;
-	height: 100dvh;
 	display: flex;
 	flex-flow: row nowrap;
 	justify-content: center;
 	align-items: center;
+	flex: 1;
 }
 
-section#login {
+#login {
 	width: 250px;
 	height: 500px;
-	background-color: #FFFFFF;
+	background-color: var(--primary-background-color);
 	box-shadow: 0 0 10px #00000045;
 	border-radius: 20px;
 	overflow: hidden;
@@ -43,63 +39,66 @@ section#login {
 	transition-timing-function: ease;
 }
 
-section#login > div#image {
+#login > #image {
 	height: 200px;
 	background: url('./images/metal.jpg') no-repeat left bottom;
 	background-size: cover;
 }
 
-section#login > div#form {
+#login > #form {
 	padding: 10px;
 }
 
-section#login > div#form > h1 {
+#login > #form > h1 {
 	margin-bottom: 10px;
 	text-align: center;
 }
 
-section#login > div#form > p {
+#login > #form > p {
 	font-size: 0.8em;
 }
 
-section#login > div#form div.fields {
+#login > #form .fields {
 	margin: 5px 0;
 	width: 100%;
 	height: 40px;
+	display: flex;
+	align-items: center;
 	background-color: var(--secondary-color);
 	border: 2px solid var(--secondary-color);
 	border-radius: 8px;
 }
 
-section#login > div#form div.fields > svg {
+#login > #form .fields > .icon-container {
 	padding: 5px;
-	font-size: 2em;
-	width: 40px;
-	height: 100%;
-	color: #FFFFFF;
+	font-size: 1.5em;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	color: var(--primary-background-color);
 }
 
-section#login > div#form div.fields > input {
+#login > #form .fields > input {
 	padding: 4px;
 	font-size: 1em;
-	width: calc(100% - 44px);
+	width: 100%;
 	height: 100%;
+	flex: 1;
 	background-color: #94CFCD;
-	border: 0;
+	border: none;
 	border-radius: 8px;
-	transform: translateY(-14px);
 }
 
-section#login > div#form div.fields > input:focus-within {
-	background-color: #FFFFFF;
+#login > #form .fields > input:focus-within {
+	background-color: var(--primary-background-color);
 }
 
-section#login > div#form div.fields > label {
+#login > #form .fields > label {
 	display: none;
 }
 
-section#login > div#form input[type="submit"],
-section#login > div#form a.buttons {
+#login > #form input[type="submit"],
+#login > #form a.buttons {
 	font-size: 1em;
 	width: 100%;
 	height: 40px;
@@ -110,16 +109,16 @@ section#login > div#form a.buttons {
 	transition: all .3s ease;
 }
 
-section#login > div#form input[type="submit"] {
-	color: #FFFFFF;
+#login > #form input[type="submit"] {
+	color: var(--primary-background-color);
 	border: none;
 }
 
-section#login > div#form input[type="submit"]:hover {
+#login > #form input[type="submit"]:hover {
 	background-color: #266967;
 }
 
-section#login > div#form a.buttons {
+#login > #form a.buttons {
 	margin-top: 5px;
 	padding: 5px;
 	text-align: center;
@@ -129,11 +128,11 @@ section#login > div#form a.buttons {
 	border: 1px solid var(--primary-color);
 }
 
-section#login > div#form a.buttons:hover {
+#login > #form a.buttons:hover {
 	background-color: #046663;
-	color: #FFFFFF;
+	color: var(--primary-background-color);
 }
 
-section#login > div#form a.buttons > svg {
+#login > #form a.buttons > .icon {
 	font-size: 0.8em;
 }
