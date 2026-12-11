@@ -1,10 +1,3 @@
-@charset 'UTF-8';
-
-:root {
-	--primary-color: #49A09D;
-	--secondary-color: #5F2C82;
-}
-
 @media screen and (min-width: 768px) {
 	body {
 		background-image: linear-gradient(to top, var(--primary-color), var(--secondary-color));
@@ -12,41 +5,41 @@
 }
 
 @media screen and (min-width: 768px) and (max-width: 992px) {
-	section#login {
+	#login {
 		width: 80vw;
-		height: 270px;
+		height: 300px;
 	}
 	
-	section#login > div#image {
+	#login > #image {
 		width: 30%;
 		height: 100%;
 		float: left;
 	}
 	
-	section#login > div#form {
+	#login > #form {
 		width: 70%;
 		float: right;
 	}
 }
 
 @media screen and (min-width: 992px) {
-	section#login {
+	#login {
 		width: 950px;
 		height: 350px;
 	}
 	
-	section#login > div#image {
+	#login > #image {
 		width: 50%;
 		height: 100%;
 		float: right;
 	}
 	
-	section#login > div#form {
+	#login > #form {
 		width: 50%;
 		float: left;
 	}
 	
-	section#login > div#form > p {
+	#login > #form > p {
 		font-size: 1em;
 	}
 }
