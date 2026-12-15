@@ -7,6 +7,6 @@ on:
 
 jobs:
   notify:
-    uses: nadsondejesusalmeida/nadsondejesusalmeida.github.io/.github/workflows/reusable-update-sitemap.yaml@main
+    uses: nadsondejesusalmeida/nadsondejesusalmeida.github.io/.github/workflows/reusable-notify-sitemap.yaml@main
     secrets:
       sitemap_dispatch_token: ${{ secrets.SITEMAP_DISPATCH_TOKEN }}
