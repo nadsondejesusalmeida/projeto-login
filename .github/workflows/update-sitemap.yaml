@@ -1,0 +1,12 @@
+name: Notificar sitemap da raiz
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  notify:
+    uses: nadsondejesusalmeida/nadsondejesusalmeida.github.io/.github/workflows/reusable-update-sitemap.yaml@main
+    secrets:
+      sitemap_dispatch_token: ${{ secrets.SITEMAP_DISPATCH_TOKEN }}
