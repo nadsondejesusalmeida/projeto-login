@@ -1,9 +1,9 @@
 import {
-	initTheme,
+	setupTheme,
 	initGlobalSidebar,
 	initGlobalFooter
 } from '/assets/scripts/index.js';
 
-initTheme();
+setupTheme();
 initGlobalSidebar();
 initGlobalFooter();
